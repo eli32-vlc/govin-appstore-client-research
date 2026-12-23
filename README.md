@@ -2,6 +2,8 @@
 
 Independent notes from a static review of one supplied Android APK and limited, read-only checks of the public catalogue API. These notes are not an official security assessment and do not establish that every listed app is safe.
 
+The original notes, documentation, and pseudocode in this repository are source-available under the **Zenith Source-Available No-Claude License (MITNC-derived, v1.0)**, where Zenith Rifle has the right to license that material. This is not an open-source license. It prohibits Claude/Anthropic processing and indirect transfer of covered material to Anthropic systems. See [LICENSE](LICENSE), [CLAUDE.md](CLAUDE.md), and [NOTICE](NOTICE.md). Third-party material and prior grants keep their own terms.
+
 ## What is here
 
 - [Reverse-engineering findings](docs/findings.md): APK metadata, configuration, and observed client behavior.
